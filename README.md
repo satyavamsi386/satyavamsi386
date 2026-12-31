@@ -2,7 +2,7 @@
 
 Entry-Level Data Analyst / BI | Excel | Power BI | SQL (MySQL) | Python (Jupyter Notebook) | Immediate Joiner
 
-Based in Visakhapatnam, Andhra Pradesh. I build dashboards and practise data cleaning, SQL querying and Python fundamentals through hands-on projects.
+Based in Pithapuram, Andhra Pradesh, India. I build dashboards and practise data cleaning, SQL querying and Python fundamentals through hands-on projects.
 
 ## Latest Python practice
 
