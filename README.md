@@ -8,15 +8,15 @@ Based in Visakhapatnam, Andhra Pradesh. I build dashboards and practise data cle
 
 - [Conditional-statements-loops](https://github.com/satyavamsi386/Conditional-statements-loops) - if/elif/else, for and while loops, string iteration, multiplication tables, star patterns and ATM PIN verification in Jupyter Notebook.
 - [Python-data-structures](https://github.com/satyavamsi386/Python-data-structures) - lists, tuples, sets and dictionaries: indexing, adding, removing, updating, duplicates and key-value operations.
-- [PYTHON-STRINGS-METHODS-INDEXING-SLICING](https://github.com/satyavamsi386/PYTHON-STRINGS-METHODS-INDEXING-SLICING) - string methods, indexing and slicing for text cleaning and formatting.
+- [PYTHON-STRINGS-TUPLES-INDEX-AND-SLICING](https://github.com/satyavamsi386/PYTHON-STRINGS-TUPLES-INDEX-AND-SLICING) - Python strings, tuples, indexing and slicing.
 
 ## Featured Data Analyst projects
 
-- [E-COMMERCE-SALES-DASHBOARD](https://github.com/satyavamsi386/E-COMMERCE-SALES-DASHBOARD) - interactive Power BI dashboard analysing revenue, profit and customer trends, with DAX measures.
-- [ZOMATO-RESTAURANT-SALES-ANALYSIS-POWER-BI](https://github.com/satyavamsi386/ZOMATO-RESTAURANT-SALES-ANALYSIS-POWER-BI) - Power BI analysis of restaurant sales, revenue and customer preferences.
-- [EMPLOYEES-ANALYSIS-DASHBOARD-POWER-BI](https://github.com/satyavamsi386/EMPLOYEES-ANALYSIS-DASHBOARD-POWER-BI) - workforce insights on headcount, performance and attrition, with Power Query and DAX.
-- [MY-SQL-PROJECTS](https://github.com/satyavamsi386/MY-SQL-PROJECTS) - MySQL queries using JOINs, GROUP BY, CASE WHEN, subqueries and window functions.
-- [Data-clean-Documentation](https://github.com/satyavamsi386/Data-clean-Documentation) - Excel data-cleaning documentation.
+- [E-COMMERCE-SALES-ANALYSIS-INSIGHTS](https://github.com/satyavamsi386/E-COMMERCE-SALES-ANALYSIS-INSIGHTS) - Power BI dashboard analysing e-commerce sales, revenue, profit and customer trends.
+- [ZOMATO-SALES-INTELLIGENCE-DASHBOARD](https://github.com/satyavamsi386/ZOMATO-SALES-INTELLIGENCE-DASHBOARD) - Power BI dashboard analysing restaurant sales, revenue and customer preferences.
+- [EMPLOYEES-DATA-VISUALIZATION-POWER-BI](https://github.com/satyavamsi386/EMPLOYEES-DATA-VISUALIZATION-POWER-BI) - Power BI workforce dashboard covering headcount, performance and attrition.
+- [MY-SQL-SALES-DATA-ANALYSIS](https://github.com/satyavamsi386/MY-SQL-SALES-DATA-ANALYSIS) - MySQL sales-data analysis.
+- [Data-clean-Documentation](https://github.com/satyavamsi386/Data-clean-Documentation) - data-cleaning documentation.
 
 ## Connect
 
